@@ -1,0 +1,11 @@
+streamlit>=1.30.0
+pandas
+numpy
+ydata-profiling
+streamlit-pandas-profiling
+pdfplumber
+google-generativeai
+openpyxl
+tabulate
+python-dotenv
+plotly
